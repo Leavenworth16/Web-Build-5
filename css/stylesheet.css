@@ -1,0 +1,450 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
+:root
+{
+    --text-color: #000000;
+    --background-color: rgb(97, 169, 214);
+    --header-color: rgb(150, 202, 235);
+    --button-color: #eaeaea;
+    --button-pressed: #cdcccc;
+}
+
+/* section
+{
+    & #box:nth-of-type(1)
+    {
+        
+    }
+} */
+
+/* Globals */
+
+.g-base
+{
+    background-color: #FFFFFF;
+    color: var(--text-color);
+    font-family: "Oswald";
+    /* margin: 0; */
+    /* padding: 20px; */
+    
+    display:flex;
+    justify-content: center;
+    align-items:center;
+}
+
+a
+{
+    color: var(--text-color);
+}
+
+/* Page / Selection */
+
+#p-home
+{
+
+    & #s-header
+    {
+        display: flex;
+        justify-content: center;
+        align-items:center;
+
+        background-color: var(--header-color);
+
+        flex-direction: column;
+
+        border-bottom: #000000;
+        border-bottom-style: solid;
+
+        width: 45rem;
+        min-height: 4rem;
+
+        margin: 0%;
+        padding: 0%;
+
+        & #s-name
+        {
+            font-size: 1.5rem;
+        }
+
+        & #s-page
+        {
+            font-size: 1rem;
+        }
+    }
+
+    & #s-navigation
+    {
+        display: grid;
+
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        grid-template-rows: 2rem;
+        gap: 0%;
+        margin: 0%;
+        padding: 0%;
+        
+
+        grid-template-areas: 
+
+        "one two three four"
+
+        ;
+
+        & #s-button
+        {
+            border-style: solid;
+            background-color: var(--button-color);
+
+            text-align: center;
+            align-content: center;
+        }
+        
+        & #s-button:nth-of-type(1)
+        {
+            grid-area: one;
+        }
+
+        & #s-button:nth-of-type(2)
+        {
+            grid-area: two;
+        }
+
+        & #s-button:nth-of-type(3)
+        {
+            grid-area: three;
+        }
+
+        & #s-button:nth-of-type(4)
+        {
+            grid-area: four;
+        }
+    }
+    
+    & #s-Home-Content
+    {
+        /* display: grid;
+
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto;
+        gap: 15px;
+        
+
+        grid-template-areas: 
+
+        "one two"
+
+        ;
+
+        & #box:nth-of-type(1)
+        {
+            grid-area: one;
+            background-color: lightskyblue;
+            width: 10rem;
+        }
+
+        & #box:nth-of-type(2)
+        {
+            grid-area: two;
+            /* background-color: lightskyblue; */
+            /*width: 10rem;
+            align-content: left;
+        } */
+
+        display: flex;
+        justify-content: left;
+        align-items:left;
+        flex-direction: row;
+        /* flex-wrap: wrap; */
+
+        margin: 0%;
+        padding: 0%;
+
+        
+        & #s-box:nth-of-type(1)
+        {
+            background-color: var(--background-color);
+            width: 11.3rem;
+            min-height: 40rem;
+            max-height: auto;
+        }
+
+        & #s-box:nth-of-type(2)
+        {
+            
+            width: 32.6rem;
+            align-content:start;
+            overflow-wrap: break-word;
+            padding-left: 1rem;
+
+            & #s-HomePage
+            {
+                display: flex;
+                flex-direction: column;
+                gap: 2rem;
+                
+                & #s-welcome
+                {
+                    padding-top: 0.5rem;
+                }
+
+                & #s-aboutMe
+                {
+
+                }
+            }
+
+            & #s-Resume
+            {
+                display: grid;
+                grid-template-columns: 15.7rem 15.7rem;
+                grid-template-rows: auto auto;
+                gap: 1rem;
+                margin: 0%;
+                padding: 0%;
+                
+
+                grid-template-areas: 
+
+                "one two" 
+                "three four"
+
+                ;
+
+                & #s-title
+                {
+                    font-weight: bold;
+                    font-size: 1.2rem;
+                }
+
+                & #s-info
+                {
+
+                }
+
+                & #s-subscript
+                {
+                    font-style: italic;
+                }
+
+                & #s-subject:nth-of-type(1)
+                {
+                    grid-area: one;
+                }
+
+                & #s-subject:nth-of-type(2)
+                {
+                    grid-area: two;
+                }
+
+                & #s-subject:nth-of-type(3)
+                {
+                    grid-area: three;
+                }
+                
+                & #s-subject:nth-of-type(4)
+                {
+                    grid-area: four;
+                }
+            }
+
+            & #s-WebAppSamples
+            {
+                display: grid;
+                grid-template-columns: 15.7rem 15.7rem;
+                grid-template-rows: auto auto;
+                gap: 1rem;
+                margin: 0%;
+                padding-top: 0.2rem;
+                
+
+                grid-template-areas: 
+
+                "one two" 
+                "three four"
+                "five six"
+
+                ;
+
+                & #s-sample:nth-of-type(1)
+                {
+                    grid-area: one;
+                }
+                
+                & #s-sample:nth-of-type(2)
+                {
+                    grid-area: two;
+                }
+
+                & #s-sample:nth-of-type(3)
+                {
+                    grid-area: three;
+                }
+
+                & #s-sample:nth-of-type(4)
+                {
+                    grid-area: four;
+                }
+
+                & #s-sample:nth-of-type(5)
+                {
+                    grid-area: five;
+                }
+
+                & #s-sample:nth-of-type(6)
+                {
+                    grid-area: six;
+                }
+
+                & #s-Title
+                {
+                    font-weight: bold;
+                    font-size: 1.2rem;
+                }
+            }
+
+            & #s-OtherSamples
+            {
+                display: grid;
+                grid-template-columns: 31.4rem;
+                grid-template-rows: auto auto auto;
+                gap: 1rem;
+                margin: 0%;
+                padding-top: 0.2rem;
+                
+
+                grid-template-areas: 
+
+                "one" 
+                "two"
+                "three"
+
+                ;
+
+                & #s-sample:nth-of-type(1)
+                {
+                    grid-area: one;
+                }
+                
+                & #s-sample:nth-of-type(2)
+                {
+                    grid-area: two;
+                }
+
+                & #s-sample:nth-of-type(3)
+                {
+                    grid-area: three;
+                }
+
+                & #s-Title
+                {
+                    font-weight: bold;
+                    font-size: 1.2rem;
+                }
+            }
+        }
+            
+        
+    }
+}
+
+@media screen and (max-width: 725px)
+{
+    .g-base
+    {
+        width: auto;
+        box-sizing: border-box;
+    }
+    
+    #p-home
+    {
+        & #s-header
+        {
+            width: 100%;
+        }
+
+        & #s-navigation
+        {
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: 2rem 2rem;
+
+            grid-template-areas: 
+
+            "one two"
+            "three four"
+
+            ;
+        }
+
+        & #s-Home-Content
+        {
+            & #s-box:nth-of-type(1)
+            {
+                display: none;
+            }
+
+            & #s-box:nth-of-type(2)
+            {
+                padding: 0%;
+
+                width: 20rem;
+
+                /* display: flex;
+
+                flex-direction: column */
+                
+                & #s-Resume
+                {
+                    display: grid;
+                    grid-template-columns: 20rem;
+                    grid-template-rows: auto auto auto auto;
+
+                    gap: 0%;
+
+                    grid-template-areas: 
+
+                    "one" 
+                    "two"
+                    "three" 
+                    "four"
+
+                    ;
+                } 
+
+                & #s-WebAppSamples
+                {
+                    grid-template-columns: 20rem;
+                    grid-template-rows: auto auto auto auto auto auto;
+
+                    gap: 1rem;
+
+                    grid-template-areas: 
+
+                    "one" 
+                    "two"
+                    "three" 
+                    "four"
+                    "five" 
+                    "six"
+
+                    ;
+                }
+
+                & #s-OtherSamples
+                {
+                    grid-template-columns: 20rem;
+                    grid-template-rows: auto auto auto;
+
+                    gap: 1rem;
+
+                    grid-template-areas: 
+
+                    "one" 
+                    "two"
+                    "three" 
+                    
+
+                    ;
+                }
+            }
+        }
+    }
+}
